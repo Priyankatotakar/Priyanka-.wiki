@@ -7,6 +7,4 @@
 ### Place : Vijaypur
 ### Hobies : listening to songs,reading books
 ### 
-![g](https://user-images.githubusercontent.com/120240355/207103416-b68406f4-cef2-461d-8455-61b541366e9c.jpg)
-
-  
+![InShot_20221212_222713243](https://user-images.githubusercontent.com/120240355/207106564-080f8592-76be-472f-bb76-53abbb50915d.jpg)
