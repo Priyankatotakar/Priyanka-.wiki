@@ -10,7 +10,7 @@
 ### Place Of Birth : Vijaypur
 ### Nationality : India 
 ### Religion : Hindu
-### Blood Group : o+ve
+
 ### Hobies : listening to songs,reading books
 ### Education Qualification :Hindu
 |Standard|Institution|Year|
