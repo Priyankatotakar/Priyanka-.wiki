@@ -6,5 +6,7 @@
 ### Name : Priyanka A Totakar
 ### Place : Vijaypur
 ### Hobies : listening to songs,reading books
-### <img src ="![photo](https://user-images.githubusercontent.com/120240355/207062666-3300d0e2-614b-4e8b-953b-78ba5f74d752.jpg)."width="2*2inches">
+### 
+![InShot_20221212_215747315](https://user-images.githubusercontent.com/120240355/207099811-ff35ab47-0bae-4371-af38-f8afd2680873.jpg)
+
   
