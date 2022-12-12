@@ -1,5 +1,4 @@
 
-<img src "=![IMG-20211124-WA0062](https://user-images.githubusercontent.com/120240355/207047263-b1c232ae-f2dd-4a90-ba19-0667888298bf.jpg)". Width ="0.5 cm">
 
 
 # Biodata
@@ -7,3 +6,7 @@
 ### Name : Priyanka A Totakar
 ### Place : Vijaypur
 ### Hobies : listening to songs,reading books
+### <img src ="                              
+![photo](https://user-images.githubusercontent.com/120240355/207062666-3300d0e2-614b-4e8b-953b-78ba5f74d752.jpg)
+     " .width=".0.5cm">
+  
