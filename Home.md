@@ -15,5 +15,4 @@
 |--------|-----------|----|
 |10<sup>th</sup>|Paramhamsha Highshcool Kakhandaki|2019-2020
 |12<sup>th</sup>|Excellent Science PU College Vijaypur|2021-2022|
-|BE 1<sup>st</sup>year| KLE Technological University,Belgaum|-|
-![IMG-20211124-WA0062](https://user-images.githubusercontent.com/120240355/206992464-cfdb70e6-355e-4a57-aa88-2623613feff7.jpg)
+|BE 1<sup>st</sup>year| KLE Technological University,belgaum|-|
