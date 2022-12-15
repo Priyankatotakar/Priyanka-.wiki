@@ -8,7 +8,8 @@
    |----|----------|----------|----------|-----------|-----------|
    |01  |Sagar V Banahatti|computer science|ugar khurd|Drawing,video games|      |
    | 02 |Divesh M  Harikant |Electrical and Electrical|Belagavi|cricket,singing|      |
-   |03  |Priyanka A Totakar|computer science|Vijayapur|Listening song ,reading books|     |
+   |03  |Priyanka A Totakar|computer science|Vijayapur|Listening song ,reading books |       |
+
            
 
 
